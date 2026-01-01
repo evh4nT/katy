@@ -1,0 +1,168 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    background: linear-gradient(135deg, #020617, #1e293b);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Poppins', sans-serif;
+    overflow: hidden;
+}
+
+/* Card */
+.card {
+    background: rgba(255, 255, 255, 0.97);
+    padding: 48px 56px;
+    border-radius: 22px;
+    max-width: 650px;
+    text-align: center;
+    box-shadow: 0 30px 55px rgba(2, 6, 23, 0.5);
+    animation: fadeIn 1.4s ease;
+    z-index: 2;
+}
+
+/* Lily */
+.lily-svg {
+    width: 190px;
+    margin-bottom: 22px;
+}
+
+/* Text */
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.3rem;
+    color: #020617;
+    margin-bottom: 22px;
+}
+
+.message {
+    font-size: 1rem;
+    color: #1e293b;
+    line-height: 1.75;
+}
+
+.signature {
+    margin-top: 26px;
+    font-size: 0.95rem;
+    color: #020617;
+}
+
+/* 💓 Heartbeat animation */
+.heartbeat {
+    animation: heartbeat 2.8s infinite;
+    transform-origin: center;
+}
+
+@keyframes heartbeat {
+    0% {
+        transform: scale(1);
+    }
+
+    10% {
+        transform: scale(1.015);
+    }
+
+    20% {
+        transform: scale(1);
+    }
+
+    30% {
+        transform: scale(1.02);
+    }
+
+    40% {
+        transform: scale(1);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+/* 🎊 Confetti */
+.confetti span {
+    position: absolute;
+    top: -10px;
+    width: 8px;
+    height: 14px;
+    background: #1e3a8a;
+    opacity: 0.8;
+    animation: fall 6s linear infinite;
+}
+
+.confetti span:nth-child(even) {
+    background: #94a3b8;
+}
+
+.confetti span:nth-child(1) {
+    left: 10%;
+    animation-delay: 0s;
+}
+
+.confetti span:nth-child(2) {
+    left: 20%;
+    animation-delay: 1s;
+}
+
+.confetti span:nth-child(3) {
+    left: 30%;
+    animation-delay: 2s;
+}
+
+.confetti span:nth-child(4) {
+    left: 40%;
+    animation-delay: 0.5s;
+}
+
+.confetti span:nth-child(5) {
+    left: 50%;
+    animation-delay: 1.5s;
+}
+
+.confetti span:nth-child(6) {
+    left: 60%;
+    animation-delay: 2.5s;
+}
+
+.confetti span:nth-child(7) {
+    left: 70%;
+    animation-delay: 1.2s;
+}
+
+.confetti span:nth-child(8) {
+    left: 80%;
+    animation-delay: 0.8s;
+}
+
+.confetti span:nth-child(9) {
+    left: 90%;
+    animation-delay: 2.2s;
+}
+
+@keyframes fall {
+    0% {
+        transform: translateY(0) rotate(0deg);
+    }
+
+    100% {
+        transform: translateY(110vh) rotate(360deg);
+    }
+}
+
+/* Fade in */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
